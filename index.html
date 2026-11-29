@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HendrixService | Official Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7fc;
+    color: #172033;
+}
+
+header {
+    background: #0b1830;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0b1830, #193c70);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.services {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.services h2,
+.about h2,
+.contact h2 {
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 4px 18px #00000010;
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.about {
+    background: white;
+    text-align: center;
+    padding: 70px 10%;
+    line-height: 1.8;
+}
+
+.about p {
+    color: #64748b;
+}
+
+.contact {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact p {
+    color: #64748b;
+    margin: 15px 0;
+}
+
+.contact-buttons {
+    margin-top: 25px;
+}
+
+.whatsapp {
+    background: #16a34a;
+}
+
+.whatsapp:hover {
+    background: #15803d;
+}
+
+.telegram {
+    background: #229ed9;
+}
+
+.telegram:hover {
+    background: #1687bd;
+}
+
+.platform {
+    background: #eaf1fc;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.platform p {
+    max-width: 650px;
+    margin: 15px auto;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+footer {
+    background: #0b1830;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* Floating contact buttons */
+
+.float-contact {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 100;
+}
+
+.float-contact a {
+    color: white;
+    text-decoration: none;
+    padding: 13px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 3px 12px #0003;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .services h2,
+    .about h2,
+    .contact h2 {
+        font-size: 25px;
+    }
+
+    .float-contact {
+        right: 10px;
+        bottom: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HENDRIXSERVICE</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#platform">Information</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <h1>Simple. Secure. Convenient.</h1>
+
+    <p>
+        Welcome to HendrixService.<br>
+        Your destination for clear payment
+        information and customer assistance.
+    </p>
+
+    <a href="#contact" class="btn">
+        Contact Us
+    </a>
+
+    <a href="#services" class="btn">
+        Explore Services
+    </a>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <h2>Our Services</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Deposit Information</h3>
+
+            <p>
+                Learn about payment procedures,
+                requirements and available support.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Withdrawal Information</h3>
+
+            <p>
+                Find general guidance about
+                withdrawal procedures and support.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Customer Support</h3>
+
+            <p>
+                Contact our support channels
+                for general service information.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PLATFORM INFORMATION -->
+
+<section class="platform" id="platform">
+
+    <h2>Platform Information</h2>
+
+    <p>
+        Find general information about online
+        platforms, account security and responsible
+        use. HendrixService does not process
+        betting transactions or collect gambling funds.
+    </p>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>About HendrixService</h2>
+
+    <p>
+        HendrixService aims to provide clear,
+        accessible service information and
+        customer support.
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>
+        Have a question? Connect with us
+        through our contact channels.
+    </p>
+
+    <div class="contact-buttons">
+
+        <a
+        href="https://wa.me/9779709600189"
+        class="btn whatsapp"
+        target="_blank"
+        rel="noopener noreferrer">
+            WhatsApp
+        </a>
+
+        <a
+        href="https://t.me/plutohendrxx"
+        class="btn telegram"
+        target="_blank"
+        rel="noopener noreferrer">
+            Telegram
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FLOATING CONTACT BUTTONS -->
+
+<div class="float-contact">
+
+    <a
+    href="https://wa.me/9779709600189"
+    class="whatsapp"
+    target="_blank"
+    rel="noopener noreferrer">
+        WhatsApp
+    </a>
+
+    <a
+    href="https://t.me/plutohendrxx"
+    class="telegram"
+    target="_blank"
+    rel="noopener noreferrer">
+        Telegram
+    </a>
+
+</div>
+
+<footer>
+
+    <p>© 2026 HendrixService. All Rights Reserved.</p>
+
+    <p>Official Customer Support Information</p>
+
+</footer>
+
+</body>
+</html>
